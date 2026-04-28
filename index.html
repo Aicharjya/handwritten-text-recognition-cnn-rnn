@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Handwritten Text Recognition System</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="fixed top-0 left-0 w-full 
+            bg-white/20 backdrop-blur-md 
+            border-b border-white/30 
+            z-50">
+
+  <div class="px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-xl font-semibold tracking-tight text-gray-900">
+  Script<span class="text-indigo-600 font-bold">2</span>Digital
+  <span class="font-normal">AI</span>
+</h1>
+
+    <div class="space-x-8 text-sm text-gray-900 font-semibold hidden md:block">
+      <a href="#upload" class="hover:text-indigo-600 transition">Try</a>
+      <a href="#output" class="hover:text-indigo-600 transition">Result</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="relative min-h-screen pt-24 flex flex-col justify-center items-center text-center px-6 
+                bg-gradient-to-br from-indigo-200 via-purple-200 to-white overflow-hidden">
+
+  <!-- Radial Glow -->
+  <div class="absolute inset-0 
+              bg-[radial-gradient(circle_at_50%_55%,rgba(139,92,246,0.35),transparent_70%)]">
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10">
+
+    <h1 class="text-5xl md:text-6xl font-semibold mb-6 leading-tight tracking-tight">
+      Transform Handwriting <br>
+      <span class="text-indigo-600">Into Digital Text</span>
+    </h1>
+
+    <p class="text-lg text-gray-700 max-w-xl mx-auto mb-10 leading-relaxed">
+      Powered by CNN & RNN Deep Learning Models.
+      Convert handwritten documents into editable digital text instantly.
+    </p>
+
+    <a href="#upload"
+       class="px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white 
+              transition duration-300 rounded-xl text-lg 
+              shadow-lg shadow-indigo-300/40 hover:scale-105 inline-block">
+      Try Now
+    </a>
+
+  </div>
+
+</section>
+
+<!-- ================= HOW + WHY SECTION ================= -->
+<section class="py-28 bg-gradient-to-b from-white via-indigo-50 to-purple-100">
+
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- HOW IT WORKS -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-semibold mb-4">
+        How It Works
+      </h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        A simple three-step process to convert handwritten text into digital format.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 mb-32">
+
+      <div class="bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl p-8 shadow-md text-center">
+        <div class="text-indigo-600 text-3xl mb-4">📄</div>
+        <h3 class="font-semibold text-lg mb-2">Upload Image</h3>
+        <p class="text-gray-600 text-sm">
+          Select or drag your handwritten document into the system.
+        </p>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl p-8 shadow-md text-center">
+        <div class="text-indigo-600 text-3xl mb-4">🤖</div>
+        <h3 class="font-semibold text-lg mb-2">AI Processing</h3>
+        <p class="text-gray-600 text-sm">
+          Our deep learning model analyzes and extracts the text.
+        </p>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl p-8 shadow-md text-center">
+        <div class="text-indigo-600 text-3xl mb-4">📝</div>
+        <h3 class="font-semibold text-lg mb-2">Get Digital Text</h3>
+        <p class="text-gray-600 text-sm">
+          Receive clean, editable digital output instantly.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- WHY SCRIPT2DIGITAL -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-semibold mb-4">
+  Why Script<span class="text-indigo-600 font-bold">2</span>Digital 
+  <span class="font-normal">AI</span>?
+</h2>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-8 text-center">
+
+      <div>
+        <div class="w-2 h-2 bg-indigo-600 rounded-full mx-auto mb-3"></div>
+        <h4 class="font-semibold mb-2">High Accuracy</h4>
+        <p class="text-gray-600 text-sm">
+          Advanced CNN & RNN models ensure precise recognition.
+        </p>
+      </div>
+
+      <div>
+        <div class="w-2 h-2 bg-indigo-600 rounded-full mx-auto mb-3"></div>
+        <h4 class="font-semibold mb-2">Fast Processing</h4>
+        <p class="text-gray-600 text-sm">
+          Efficient architecture delivers quick results.
+        </p>
+      </div>
+
+      <div>
+        <div class="w-2 h-2 bg-indigo-600 rounded-full mx-auto mb-3"></div>
+        <h4 class="font-semibold mb-2">Editable Output</h4>
+        <p class="text-gray-600 text-sm">
+          Extracted text is fully editable and ready to use.
+        </p>
+      </div>
+
+      <div>
+        <div class="w-2 h-2 bg-indigo-600 rounded-full mx-auto mb-3"></div>
+        <h4 class="font-semibold mb-2">Secure & Private</h4>
+        <p class="text-gray-600 text-sm">
+          Your uploaded documents remain confidential.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= UPLOAD SECTION ================= -->
+<section id="upload" 
+  class="py-24 bg-gradient-to-b from-white via-indigo-50 to-purple-100 flex justify-center items-center">
+
+  <div class="bg-white/80 backdrop-blur-sm border border-gray-200 shadow-xl rounded-2xl p-10 w-full max-w-2xl text-center">
+
+    <div class="mb-10">
+      <p class="text-sm uppercase tracking-widest text-indigo-600 mb-3">
+        Step 01
+      </p>
+
+      <h2 class="text-2xl md:text-3xl font-semibold">
+        Upload Your Handwritten Image
+      </h2>
+
+      <p class="text-gray-600 mt-3 text-sm max-w-md mx-auto">
+        Select or drag your handwritten document to begin the recognition process.
+      </p>
+    </div>
+
+    <div class="border-2 border-dashed border-gray-300 rounded-xl p-10 mb-6 bg-white">
+      <p class="text-gray-500 mb-4">Drag & Drop your image here</p>
+      <input type="file"
+             id="imageInput"
+             accept="image/*"
+             class="block mx-auto text-sm text-gray-500">
+    </div>
+
+    <button
+      id="convertBtn"
+      class="px-8 py-3 bg-indigo-600 hover:bg-indigo-500 text-white 
+             font-semibold rounded-xl shadow-lg shadow-indigo-300/40 
+             transition duration-300 hover:scale-105">
+      Convert
+    </button>
+
+  </div>
+
+</section>
+
+<!-- ================= OUTPUT SECTION ================= -->
+<section id="output"
+  class="py-28 bg-gradient-to-b from-purple-100 via-indigo-50 to-white hidden opacity-0 translate-y-10 transition-all duration-700 ease-out">
+
+  <div class="max-w-5xl mx-auto px-6">
+
+    <h2 class="text-3xl font-semibold text-center mb-12">
+      Extracted Result
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Uploaded Image -->
+      <div class="bg-white/90 backdrop-blur-sm border border-gray-200 shadow-xl rounded-2xl p-6">
+        <h3 class="text-xl font-semibold mb-4">
+          Uploaded Image
+        </h3>
+        <div id="imagePreviewContainer"
+             class="h-64 bg-gray-100 border border-gray-300 rounded-xl flex items-center justify-center text-gray-400 overflow-hidden">
+          <span id="previewPlaceholder">Image Preview Area</span>
+          <img id="previewImage" class="hidden h-full object-contain rounded-xl" />
+        </div>
+      </div>
+
+      <!-- Extracted Text -->
+      <div class="bg-white/90 backdrop-blur-sm border border-gray-200 shadow-xl rounded-2xl p-6">
+        <h3 class="text-xl font-semibold mb-4">
+          Extracted Text
+        </h3>
+        <div class="h-64 bg-gray-100 border border-gray-300 rounded-xl p-6 overflow-y-auto">
+          <p id="extractedText"
+             class="text-gray-700 text-sm leading-relaxed font-mono whitespace-pre-line">
+Recognized text will appear here...
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gradient-to-t from-gray-950 via-gray-900 to-gray-800 text-gray-300 pt-8 pb-4">
+
+  <div class="max-w-6xl mx-auto px-6">
+
+    <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-6">
+
+      <!-- Brand -->
+      <div class="text-center md:text-left">
+        <h3 class="text-base font-semibold mb-2 text-white">
+  Script<span class="text-indigo-500 font-bold">2</span>Digital 
+  <span class="font-normal">AI</span>
+</h3>
+        <p class="text-sm text-gray-400 max-w-xs leading-relaxed">
+          Convert handwritten documents into clean, editable digital text instantly using advanced AI technology.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="text-center md:text-left">
+        <p class="font-semibold mb-2 text-white text-sm">Quick Links</p>
+        <div class="space-y-1 text-sm">
+          <a href="#upload" class="block hover:text-indigo-400 transition duration-200">
+            Upload
+          </a>
+          <a href="#result" class="block hover:text-indigo-400 transition duration-200">
+            Result
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Divider -->
+    <div class="mt-6 border-t border-gray-700 pt-4 text-center text-xs text-gray-500">
+      © 2026 Script2Digital AI. All rights reserved.
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+
+const convertBtn = document.getElementById("convertBtn");
+const outputSection = document.getElementById("output");
+const imageInput = document.getElementById("imageInput");   // MOVED UP
+
+const previewImage = document.getElementById("previewImage");
+const previewPlaceholder = document.getElementById("previewPlaceholder");
+
+convertBtn.addEventListener("click", async () => {
+
+  const file = imageInput.files[0];
+
+  if (!file) {
+    alert("Please upload an image first.");
+    return;
+  }
+
+  const formData = new FormData();
+  formData.append("file", file);
+
+  const response = await fetch("http://127.0.0.1:8000/upload/", {
+    method: "POST",
+    body: formData
+  });
+
+  const data = await response.json();
+
+document.getElementById("extractedText").innerText =
+  data.extracted_text || "No text detected";
+
+outputSection.classList.remove("hidden");
+outputSection.style.opacity = "1";
+outputSection.style.transform = "translateY(0)";
+
+outputSection.scrollIntoView({ behavior: "smooth" });
+
+});
+
+imageInput.addEventListener("change", function () {
+
+  const file = this.files[0];
+
+  if (file) {
+    const reader = new FileReader();
+
+    reader.onload = function (e) {
+      previewImage.src = e.target.result;
+      previewImage.classList.remove("hidden");
+      previewPlaceholder.classList.add("hidden");
+    };
+
+    reader.readAsDataURL(file);
+  }
+
+});
+
+</script>
+</body>
+</html>
